@@ -1,5 +1,5 @@
 # Installation
-
+## Docker Installation auf Entwicklersystem
 ```bash
 apt-get install docker-engine
 ```
@@ -23,11 +23,15 @@ bundle install
 ```
 
 ## RVM
-
+https://rvm.io/
 ```bash
 gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 ```
 
 
+# Links
+
+* Gutes aktuelles Rails Update Tutorial http://railsapps.github.io/updating-rails.html
+* https://rvm.io/
 
 
