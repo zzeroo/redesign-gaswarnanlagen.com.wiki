@@ -5,10 +5,13 @@ apt-get install docker-engine
 ```
 
 # Installation im Docker Container
-
+Zuerst müssen einige Tools und die Postgres Datenbank installiert werden.
 ```bash
 apt-get update
-apt-get install curl git wget python
+apt-get install curl git python postgresql libpq-dev
+```
+
+```bash
 \curl -sSL https://get.rvm.io | bash -s stable
 ```
 
