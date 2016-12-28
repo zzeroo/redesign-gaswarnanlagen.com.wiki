@@ -1,0 +1,33 @@
+# Installation
+
+```bash
+apt-get install docker-engine
+```
+
+# Installation im Docker Container
+
+```bash
+apt-get update
+apt-get install curl git wget python
+\curl -sSL https://get.rvm.io | bash -s stable
+```
+
+```bash
+rvm install ruby-2.1.2
+```
+
+```bash
+git clone https://github.com/zzeroo/redesign-gaswarnanlagen.com.git
+cd redesign-gaswarnanlagen.com
+bundle install
+```
+
+## RVM
+
+```bash
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+```
+
+
+
+
